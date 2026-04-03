@@ -1,0 +1,17 @@
+# Python env
+venv/
+.env/
+.env
+
+# Secrets
+*.env
+*.key
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/

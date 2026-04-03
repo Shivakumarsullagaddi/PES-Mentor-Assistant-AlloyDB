@@ -1,0 +1,4 @@
+functions-framework==3.*
+pg8000
+google-cloud-alloydb-connector
+google-cloud-aiplatform
